@@ -4,7 +4,7 @@
 # with php-fpm); worker mode is not used.
 
 x-sspanel: &sspanel
-  image: ${SSPANEL_IMAGE:-ghcr.io/anankke/sspanel-uim}:${SSPANEL_VERSION:-latest}
+  image: ryanlovesdocker/sspanel-uim:26.3.0
   restart: unless-stopped
   env_file: .env
   volumes:
